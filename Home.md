@@ -6,7 +6,7 @@ Marknish is a markup language as well as an Android Library which makes it easy 
 
 ## Backend - Creating a render-ready code
 
-In the current version (v1.0), Marknish only supports 5 basic rendering elements.
+In the current version [![Release](https://jitpack.io/v/tanishqsh/marknish.svg)](https://jitpack.io/#tanishqsh/marknish), Marknish only supports 5 basic rendering elements.
 
 * Bullets
 
