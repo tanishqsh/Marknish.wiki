@@ -30,3 +30,20 @@ Rendering Ready Code:
 
 * Separator
 > separator tag has not been included in the rendering ready code format. However, it is usable in the Android Library Client.
+
+## Android Side Usage
+
+Get the scrollview element from the XMl.
+`ScrollView container = findViewbyId(R.id.container);`
+
+Get the render-ready code from the server or any external place. Make sure the render ready codes follow the syntax.
+
+`String render_ready_code = "<n_heading> This is a heading </n_heading>. <n_paragraph> We are going to talk about some random things in order to make this paragraph a bit longer, bigger and a great one at that. </n_paragraph>. One thing to note is, anything outside the brackets and tags will be ignored. So, let us try with the bullets. <n_bullet> This is a bullet point </n_bullet>. <n_paragraph> Also, we have image support as well </n_paragraph> <n_image> http://via.placeholder.com/350x150 </n_image>"`
+
+Create an object of NishParser
+`NishParser nP = new NishParser(getContext());`
+
+Add the rendered view in the container.
+`container.addView(nP.ReturnView(render_ready_code));`
+
+#DONE!
