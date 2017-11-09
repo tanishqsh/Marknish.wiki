@@ -27,7 +27,7 @@ Rendering Ready Code:
 
 Rendering Ready Code:
 
-### Marknish uses Glide for efficient image loading.It's implementation has been added below in Android Client Implementation.
+Marknish uses Glide for efficient image loading.It's implementation has been added below in Android Client Implementation.
 
 `<n_image> This is a paragraph </n_image>`
 
@@ -58,8 +58,9 @@ Add the dependency to your add module `build.gradle` file:
 
 ```
 
-### Marknish uses Glide for efficient image loading.It's implementation has been added below in Android Client Implementation.
-#### Add Glide to your `build.gradle`
+Marknish uses Glide for efficient image loading
+
+Add Glide to your `build.gradle`
 
 ```
 repositories {
