@@ -26,12 +26,53 @@ Rendering Ready Code:
 * Image
 
 Rendering Ready Code:
+
+### Marknish uses Glide for efficient image loading.It's implementation has been added below in Android Client Implementation.
+
 `<n_image> This is a paragraph </n_image>`
+
 
 * Separator
 > separator tag has not been included in the rendering ready code format. However, it is usable in the Android Library Client.
 
-## Android Side Usage
+## Android Client Implementation
+
+
+Add it in your root `build.gradle` at the end of repositories:
+
+```
+allprojects {
+	repositories {
+		...
+		maven { url "https://jitpack.io" }
+	}
+}
+```
+Add the dependency to your add module `build.gradle` file:
+
+```
+	dependencies {
+	        compile 'com.github.tanishqsh:marknish:v1.1'
+	}
+
+
+```
+
+### Marknish uses Glide for efficient image loading.It's implementation has been added below in Android Client Implementation.
+#### Add Glide to your `build.gradle`
+
+```
+repositories {
+  mavenCentral()
+  maven { url 'https://maven.google.com' }
+}
+
+dependencies {
+  compile 'com.github.bumptech.glide:glide:4.3.1'
+  annotationProcessor 'com.github.bumptech.glide:compiler:4.3.1'
+}
+
+```
 
 ### Get the scrollview element from the XMl.
 `ScrollView container = findViewbyId(R.id.container);`
